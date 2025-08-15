@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduBoard - Student Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="dashboard-container">
+        
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-graduation-cap"></i> EduBoard</h2>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="#dashboard" class="active"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                <li><a href="#subjects"><i class="fas fa-book"></i> Subjects</a></li>
+                <li><a href="#progress"><i class="fas fa-calendar-check"></i> Attendance</a></li>
+                <li><a href="#profile"><i class="fas fa-user"></i> Profile</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header Section -->
+            <header id="dashboard" class="header">
+                <div class="header-left">
+                    <h1>Dashboard</h1>
+                </div>
+                <div class="header-right">
+                    <div class="notification-icon">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </div>
+                    <div class="profile-info">
+                        <img src="./Ganesh.png" alt="Student Avatar" class="avatar">
+                        <div class="profile-details">
+                            <span class="student-name">Lekkala Ganesh</span>
+                            <span class="student-id">ID: 2024001</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Student Overview Cards -->
+            <section id="subjects" class="overview-section">
+                <h2>Overview</h2>
+                <div class="cards-container">
+                    <div class="overview-card">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>GPA</h3>
+                            <p class="card-value">3.8</p>
+                            <span class="card-trend positive">↑ 0.2</span>
+                        </div>
+                    </div>
+                    <div class="overview-card">
+                        <div class="card-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Attendance</h3>
+                            <p class="card-value">92%</p>
+                            <span class="card-trend positive">↑ 3%</span>
+                        </div>
+                    </div>
+                    <div class="overview-card">
+                        <div class="card-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Assignments Due</h3>
+                            <p class="card-value">5</p>
+                            <span class="card-trend neutral">This week</span>
+                        </div>
+                    </div>
+                    <div class="overview-card">
+                        <div class="card-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Total Credits</h3>
+                            <p class="card-value">45</p>
+                            <span class="card-trend positive">On track</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progress Table -->
+            <section id="progress" class="progress-section">
+                <h2>Subject Progress</h2>
+                <div class="table-container">
+                    <table class="progress-table">
+                        <thead>
+                            <tr>
+                                <th>Subject</th>
+                                <th>Progress</th>
+                                <th>Grade</th>
+                                <th>Credits</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Advanced Mathematics</td>
+                                <td>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 85%"></div>
+                                    </div>
+                                    <span>85%</span>
+                                </td>
+                                <td><span class="grade-badge grade-a">A</span></td>
+                                <td>4</td>
+                            </tr>
+                            <tr>
+                                <td>Data Structures</td>
+                                <td>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 78%"></div>
+                                    </div>
+                                    <span>78%</span>
+                                </td>
+                                <td><span class="grade-badge grade-b">B+</span></td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <td>Web Development</td>
+                                <td>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 92%"></div>
+                                    </div>
+                                    <span>92%</span>
+                                </td>
+                                <td><span class="grade-badge grade-a">A</span></td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <td>Database Systems</td>
+                                <td>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 70%"></div>
+                                    </div>
+                                    <span>70%</span>
+                                </td>
+                                <td><span class="grade-badge grade-b">B</span></td>
+                                <td>3</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Upcoming Deadlines -->
+            <section class="deadlines-section">
+                <h2>Upcoming Deadlines</h2>
+                <div class="deadlines-list">
+                    <div class="deadline-item">
+                        <div class="deadline-date">
+                            <span class="date-day">15</span>
+                            <span class="date-month">Dec</span>
+                        </div>
+                        <div class="deadline-details">
+                            <h4>Mathematics Assignment</h4>
+                            <p>Chapter 5: Integration Problems</p>
+                            <span class="deadline-time">Due in 3 days</span>
+                        </div>
+                    </div>
+                    <div class="deadline-item">
+                        <div class="deadline-date">
+                            <span class="date-day">18</span>
+                            <span class="date-month">Dec</span>
+                        </div>
+                        <div class="deadline-details">
+                            <h4>Web Development Project</h4>
+                            <p>Portfolio Website Submission</p>
+                            <span class="deadline-time">Due in 6 days</span>
+                        </div>
+                    </div>
+                    <div class="deadline-item">
+                        <div class="deadline-date">
+                            <span class="date-day">20</span>
+                            <span class="date-month">Dec</span>
+                        </div>
+                        <div class="deadline-details">
+                            <h4>Database Exam</h4>
+                            <p>SQL Queries and Normalization</p>
+                            <span class="deadline-time">Due in 8 days</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Student Profile -->
+            <section  id="profile" class="profile-section">
+                <h2>Student Profile</h2>
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <img src="./Ganesh.png" alt="Student Avatar" class="profile-avatar">
+                        <div class="profile-info-main">
+                            <h3>Lekkala Ganesh</h3>
+                            <p>Computer Science Student</p>
+                        </div>
+                    </div>
+                    <div class="profile-details">
+                        <div class="detail-item">
+                            <i class="fas fa-id-card"></i>
+                            <span><strong>Roll No:</strong> 2024001</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <span><strong>Email:</strong> lekkala.ganesh@university.edu</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-university"></i>
+                            <span><strong>College:</strong> Tech University</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-book"></i>
+                            <span><strong>Department:</strong> Computer Science & Engineering</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span><strong>Year:</strong> 3rd Year</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
